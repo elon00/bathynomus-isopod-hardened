@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bathynomus_isopod_hardened_reentrancy_blocked
+#print axioms bathynomus_isopod_hardened_underpaid_rejected
+#print axioms bathynomus_isopod_hardened_zero_owner_rejected
+#print axioms bathynomus_isopod_hardened_mint_preserves_cap
+#print axioms bathynomus_isopod_hardened_mint_conserves_supply_diff
+end LeanVerify
